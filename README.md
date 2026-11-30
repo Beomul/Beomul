@@ -27,34 +27,40 @@
 
 ## Projects
 
-### [배달싹](https://github.com/Beomul/SeSac-4)
+### 배달싹 — MSA 기반 배달 주문 플랫폼
 
-MSA 기반 배달 주문 플랫폼 · 2026.10 – 2026.11 · 5인
+| 기간 | 인원 | 담당 | 레포 |
+|:---:|:---:|:---:|:---:|
+| 2026.10 – 2026.11 | 5인 | delivery 서비스 (백엔드 + 라이더 화면) | [SeSac-4](https://github.com/Beomul/SeSac-4) |
 
-`Spring Boot 4` `PostgreSQL` `RabbitMQ` `Valkey` `AWS EKS` `React`
+<img src="https://img.shields.io/badge/Spring%20Boot%204-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" /> <img src="https://img.shields.io/badge/Valkey-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/AWS%20EKS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
 
-**delivery 서비스 담당 (백엔드 + 라이더 화면)**
-
-- 동시 배차 수락 시 1명만 성공하도록 조건부 UPDATE와 부분 유니크 인덱스로 처리
-- Transactional Outbox로 이벤트 발행 정합성 보장, 소비 측 멱등 처리
-- Redis 기반 라이더 실시간 위치 추적, 카카오 길찾기 경로 연동
-- 배차 · 픽업 · 완료 시 AWS SES 메일 발송
-- 라이더 배차 대기, 진행 중 배달, 배달 내역 화면 구현
+| 구분 | 내용 |
+|---|---|
+| **동시성 제어** | 동시 배차 수락 시 1명만 성공 (조건부 UPDATE + 부분 유니크 인덱스) |
+| **이벤트 정합성** | Transactional Outbox로 이벤트 유실 방지, 소비 측 멱등 처리 |
+| **실시간 위치** | Redis 기반 라이더 위치 추적, 카카오 길찾기 경로 연동 |
+| **메일 알림** | 배차 · 픽업 · 완료 시 AWS SES 메일 발송 |
+| **라이더 화면** | 배차 대기, 진행 중 배달, 배달 내역 화면 |
 
 <br/>
 
-### [BaseCamp](https://github.com/Beomul/team-basecamp)
+### BaseCamp — 캠핑장 예약 플랫폼
 
-캠핑장 예약 플랫폼 · 2026.07 · 4인
+| 기간 | 인원 | 담당 | 레포 |
+|:---:|:---:|:---:|:---:|
+| 2026.07 | 4인 | 커뮤니티 (백엔드 + 화면) | [team-basecamp](https://github.com/Beomul/team-basecamp) |
 
-`Spring Boot 3` `MySQL` `MinIO` `React`
+<img src="https://img.shields.io/badge/Spring%20Boot%203-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
 
-**커뮤니티 담당 (백엔드 + 화면)**
+| 구분 | 내용 |
+|---|---|
+| **게시판 · 댓글** | 게시판 · 댓글 CRUD, 게시글 신고 |
+| **이미지 업로드** | MinIO 업로드, 수정 · 삭제 시 저장된 파일까지 정리 |
+| **조회수** | 벌크 UPDATE로 원자적 증가 |
+| **마이페이지** | 내가 쓴 글 목록 |
 
-- 게시판 · 댓글 CRUD, 게시글 신고
-- MinIO 이미지 업로드, 게시글 수정 · 삭제 시 저장된 파일까지 정리
-- 벌크 UPDATE로 조회수 원자적 증가
-- 마이페이지 내가 쓴 글 목록
+<br/>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" />
